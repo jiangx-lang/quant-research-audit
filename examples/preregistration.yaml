@@ -1,0 +1,12 @@
+title: Public example return-prediction experiment
+hypothesis: A lagged public feature is associated with the next observation.
+registered_at: 2024-01-01T00:00:00Z
+dataset: synthetic-example-v1
+sample_start: 2020-01-01T00:00:00Z
+sample_end: 2023-12-31T00:00:00Z
+outcome: next_observation
+method: ordinary least squares with a fixed specification
+exclusion_rules:
+  - Exclude rows with missing feature values
+significance_level: 0.05
+
